@@ -1,0 +1,14 @@
+sample_annotations.json
+sample_annotations_week02.json
+week01_class_counts.csv
+traffic_class_counts_week01.csv
+__pycache__/
+.venv/
+venv/
+node_modules
+outputs/
+*.log
+*.pdf
+*.docx
+*.pptx
+*.xlsx
